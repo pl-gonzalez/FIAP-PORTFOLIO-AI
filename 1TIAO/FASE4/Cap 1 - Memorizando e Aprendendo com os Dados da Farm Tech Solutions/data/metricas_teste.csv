@@ -1,0 +1,4 @@
+estrategia,accuracy,balanced_accuracy,precision,recall,f1
+Baseline,0.8108108108108109,0.5,0.0,0.0,0.0
+Regra fixa,1.0,1.0,1.0,1.0,1.0
+Machine Learning,1.0,1.0,1.0,1.0,1.0

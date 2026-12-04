@@ -1,0 +1,10 @@
+﻿pandas
+numpy
+matplotlib
+seaborn
+oracledb
+python-dotenv
+scikit-learn
+joblib
+streamlit
+bcrypt

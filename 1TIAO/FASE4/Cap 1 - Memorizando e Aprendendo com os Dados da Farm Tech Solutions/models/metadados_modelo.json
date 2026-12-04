@@ -1,0 +1,17 @@
+{
+    "modelo": "modelo_reduzido",
+    "algoritmo": "DecisionTreeClassifier",
+    "atributos": [
+        "temperatura",
+        "umidade"
+    ],
+    "target": "estado_bomba",
+    "max_depth": 4,
+    "random_state": 42,
+    "registros_treinamento": 441,
+    "validacao_cruzada": "TimeSeriesSplit",
+    "n_splits": 5,
+    "criterio_selecao": "f1",
+    "probabilidade_chuva_treinamento": 30,
+    "origem_dados": "SIMULACAO_PYTHON"
+}

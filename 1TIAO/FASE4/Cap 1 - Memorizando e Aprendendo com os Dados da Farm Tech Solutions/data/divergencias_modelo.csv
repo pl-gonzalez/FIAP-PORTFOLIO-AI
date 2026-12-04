@@ -1,0 +1,1 @@
+id_leitura,nome_cultura,data_hora,temperatura,umidade,ph,nitrogenio,fosforo,potassio,prob_chuva,estado_bomba,origem_dado,previsao_ml,probabilidade_irrigacao,previsao_regra_fixa,previsao_baseline,concordancia_regra_ml,previsao_correta
